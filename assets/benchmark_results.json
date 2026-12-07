@@ -1,0 +1,77 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3080",
+  "results": [
+    {
+      "op": "RMSNorm",
+      "label": "RMSNorm\n(4096x4096)",
+      "shape": "4096x4096",
+      "dtype": "float16",
+      "pytorch_ms": 1.001,
+      "triton_ms": 0.1009,
+      "speedup": 9.92,
+      "pytorch_gbps": 67.0,
+      "triton_gbps": 665.1,
+      "max_abs_err": 0.00391
+    },
+    {
+      "op": "RMSNorm",
+      "label": "RMSNorm\n(4096x8192)",
+      "shape": "4096x8192",
+      "dtype": "float16",
+      "pytorch_ms": 1.9644,
+      "triton_ms": 0.1983,
+      "speedup": 9.91,
+      "pytorch_gbps": 68.3,
+      "triton_gbps": 677.0,
+      "max_abs_err": 0.00391
+    },
+    {
+      "op": "SwiGLU",
+      "label": "SwiGLU\n(4096x4096)",
+      "shape": "4096x4096",
+      "dtype": "float16",
+      "pytorch_ms": 0.9423,
+      "triton_ms": 0.1491,
+      "speedup": 6.32,
+      "pytorch_gbps": 106.8,
+      "triton_gbps": 675.2,
+      "max_abs_err": 0.00391
+    },
+    {
+      "op": "SwiGLU",
+      "label": "SwiGLU\n(4096x11008)",
+      "shape": "4096x11008",
+      "dtype": "float16",
+      "pytorch_ms": 2.5058,
+      "triton_ms": 0.3936,
+      "speedup": 6.37,
+      "pytorch_gbps": 108.0,
+      "triton_gbps": 687.3,
+      "max_abs_err": 0.00195
+    },
+    {
+      "op": "Softmax",
+      "label": "Softmax\n(4096x4096)",
+      "shape": "4096x4096",
+      "dtype": "float16",
+      "pytorch_ms": 0.4973,
+      "triton_ms": 0.1001,
+      "speedup": 4.97,
+      "pytorch_gbps": 134.9,
+      "triton_gbps": 670.3,
+      "max_abs_err": 3.81e-06
+    },
+    {
+      "op": "Softmax",
+      "label": "Softmax\n(4096x8192)",
+      "shape": "4096x8192",
+      "dtype": "float16",
+      "pytorch_ms": 0.9915,
+      "triton_ms": 0.1981,
+      "speedup": 5.0,
+      "pytorch_gbps": 135.4,
+      "triton_gbps": 677.5,
+      "max_abs_err": 3.81e-06
+    }
+  ]
+}
